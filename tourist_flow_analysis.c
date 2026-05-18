@@ -106,8 +106,8 @@ int main() {
         printf("  Trend   : Critical overcrowding detected.\n");
         printf("  Action  : Implement crowd control measures immediately.\n");
     }
-    else if (touristCount >= capacity * 0.75) {
-        printf("  Status  : HIGH DEMAND - Near full capacity.\n");
+    else if (touristCount >= capacity * 0.80) {  /* changed from 0.75 to 0.80 */
+        printf("  Status  : HIGH DEMAND\n");
         printf("  Trend   : Strong seasonal tourist flow detected.\n");
         printf("  Action  : Increase resources and staff allocation.\n");
     }

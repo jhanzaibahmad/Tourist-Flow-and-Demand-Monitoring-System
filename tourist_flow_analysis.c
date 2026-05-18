@@ -53,7 +53,7 @@ int main() {
             break;
         case 2:
             sprintf(destName, "Mountain Retreat");
-            capacity = 2000;
+            capacity = 2500;  /* changed from 2000 to 2500 */
             break;
         case 3:
             sprintf(destName, "Cultural Heritage Site");
